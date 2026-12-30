@@ -1,0 +1,23 @@
+item_name,category,unit_price_uah
+Vegetables,Groceries,45.0
+Fruits,Groceries,65.0
+Grains,Groceries,50.0
+Dairy,Groceries,42.0
+Meat,Groceries,195.0
+Fish,Groceries,240.0
+Snacks,Groceries,35.0
+Nuts,Groceries,320.0
+Fats,Groceries,75.0
+Shampoo,Hygiene,130.0
+Washing powder,Hygiene,260.0
+Cleaning supplies,Hygiene,95.0
+Personal hygiene,Hygiene,85.0
+Notebooks,Stationery,25.0
+Pens,Stationery,18.0
+Glue,Stationery,30.0
+Paper,Stationery,180.0
+Textbooks,Stationery,350.0
+Kids clothing,Clothing,450.0
+Adult clothing,Clothing,850.0
+Footwear,Clothing,1400.0
+Monthly travel pass,Transport,650.0

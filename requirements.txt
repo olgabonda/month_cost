@@ -1,0 +1,4 @@
+# Python 3.15.3 
+pytest # pytest-9.2.0
+pluggy # pluggy-1.7.0
+streamlit # streamlit 1.69.0

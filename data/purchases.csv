@@ -1,0 +1,46 @@
+date,item_name,category,quantity,unit
+2026-10-01,Monthly travel pass,Transport,1.0,unit
+2026-10-02,Dairy,Groceries,2.0,pcs
+2026-10-02,Snacks,Groceries,3.0,packs
+2026-10-05,Vegetables,Groceries,2.5,kg
+2026-10-05,Meat,Groceries,1.5,kg
+2026-10-08,Dairy,Groceries,1.0,pcs
+2026-10-08,Snacks,Groceries,2.0,packs
+2026-10-10,Shampoo,Hygiene,1.0,pcs
+2026-10-10,Washing powder,Hygiene,1.0,packs
+2026-10-12,Notebooks,Stationery,5.0,pcs
+2026-10-12,Pens,Stationery,4.0,pcs
+2026-10-15,Dairy,Groceries,2.0,pcs
+2026-10-15,Snacks,Groceries,2.0,packs
+2026-10-18,Fruits,Groceries,2.0,kg
+2026-10-18,Grains,Groceries,2.0,packs
+2026-10-20,Kids clothing,Clothing,2.0,pcs
+2026-10-22,Dairy,Groceries,1.0,pcs
+2026-10-22,Snacks,Groceries,3.0,packs
+2026-10-25,Fish,Groceries,1.2,kg
+2026-10-25,Fats,Groceries,1.0,pcs
+2026-10-28,Dairy,Groceries,2.0,pcs
+2026-10-28,Snacks,Groceries,2.0,packs
+2026-10-30,Cleaning supplies,Hygiene,2.0,pcs
+2026-11-01,Monthly travel pass,Transport,1.0,unit
+2026-11-02,Dairy,Groceries,2.0,pcs
+2026-11-02,Snacks,Groceries,3.0,packs
+2026-11-05,Nuts,Groceries,0.5,kg
+2026-11-05,Vegetables,Groceries,3.0,kg
+2026-11-08,Dairy,Groceries,1.0,pcs
+2026-11-08,Snacks,Groceries,2.0,packs
+2026-11-10,Personal hygiene,Hygiene,3.0,pcs
+2026-11-12,Glue,Stationery,2.0,pcs
+2026-11-12,Paper,Stationery,1.0,packs
+2026-11-14,Textbooks,Stationery,2.0,pcs
+2026-11-15,Dairy,Groceries,2.0,pcs
+2026-11-15,Snacks,Groceries,2.0,packs
+2026-11-18,Adult clothing,Clothing,1.0,pcs
+2026-11-20,Footwear,Clothing,1.0,pcs
+2026-11-22,Dairy,Groceries,1.0,pcs
+2026-11-22,Snacks,Groceries,3.0,packs
+2026-11-25,Meat,Groceries,2.0,kg
+2026-11-26,Fruits,Groceries,1.5,kg
+2026-11-28,Dairy,Groceries,2.0,pcs
+2026-11-28,Snacks,Groceries,2.0,packs
+2026-12-29,Fish,Groceries,2.0,kg
