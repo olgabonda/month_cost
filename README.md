@@ -25,8 +25,9 @@ pip install -r requirements.txt
 python main.py
 
 
+Застосунок на Streamlit "My budget" 
+https://monthcost-wds7xufyllnkfbcth2shst.streamlit.app/
 
-Застосунок на Streamlit "My budget"
 
 part_1 "My expenses" : recording and analysis of monthly expenses by category and individual items
 

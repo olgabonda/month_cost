@@ -62,32 +62,40 @@ month = st.sidebar.selectbox("Month", list(range(1, 13)), index=latest_date.mont
 st.sidebar.divider()
 st.sidebar.header("Add Expense")
 
+# Вивід повідомлення про успіх після st.rerun()
+if "form_success" in st.session_state:
+    st.sidebar.success(st.session_state.pop("form_success"))
+
 with st.sidebar.form("add_form", clear_on_submit=True):
     # Можна вибрати товар зі списку або вписати назву нового вручну
     item_name = st.selectbox("Product", sorted(prices.keys()), accept_new_options=True)
     quantity = st.number_input("Quantity", min_value=0.1, value=1.0, step=0.5)
     purchase_date = st.date_input("Date", value=date.today())
 
-    # Схований блок: відкриваєш тільки коли вписала новий товар, якого ще немає в прайсі
+    # Схований блок: відкривається тільки коли вписано новий товар, якого ще немає в прайсі
     with st.expander("New product details \n (if not in list)"):
         categories = sorted({p.category for p in prices.values()})
         new_category = st.selectbox("Category", categories, accept_new_options=True)
         new_price = st.number_input("Price per unit (UAH)", min_value=0.0, value=0.0, step=1.0)
 
     if st.form_submit_button("Save", use_container_width=True) and item_name:
-        add_purchase(
-            PURCHASES_FILE,
-            PRICES_FILE,
-            prices,
-            purchases,
-            purchase_date,
-            item_name,
-            quantity,
-            new_category,
-            new_price,
-        )
-        st.cache_data.clear()
-        st.rerun()
+        if item_name.strip() not in prices and new_price == 0:
+            st.error("Please enter the price for the new product.")
+        else:
+            add_purchase(
+                PURCHASES_FILE,
+                PRICES_FILE,
+                prices,
+                purchases,
+                purchase_date,
+                item_name,
+                quantity,
+                new_category,
+                new_price,
+            )
+            st.session_state["form_success"] = f"Expense '{item_name.strip()}' saved!"
+            st.cache_data.clear()
+            st.rerun()
 
 
 # Вивід інформації за поточний місяць
@@ -156,7 +164,7 @@ col_bar, col_line = st.columns(2)
 
 with col_bar:
     st.subheader(f"Expenses by Category \n ({year}-{month:02d})")
-    st.bar_chart(pd.Series(total_month), color="#03450B")
+    st.bar_chart(pd.Series(total_month), color="#086756")
 
 with col_line:
     st.subheader("Monthly Spending Trend")

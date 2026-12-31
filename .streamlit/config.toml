@@ -1,0 +1,5 @@
+[theme]
+primaryColor = "#057d19"              # Глибокий оливковий для кнопок та рамок
+backgroundColor = "#e1eeb8"           # Легкий оливковий для основного фону
+secondaryBackgroundColor = "#9ab97e"  # Трохи темніший оливковий для бічної панелі (sidebar) та полів вводу
+textColor = "#082f05"      

@@ -1,0 +1,8 @@
+collected 4 items                                                                                                                                              
+
+tests/test_budget.py::test_wrong_category_takes_price_category_and_warns PASSED                                                                          [ 25%]
+tests/test_budget.py::test_invalid_rows_are_skipped_with_warnings PASSED                                                                                 [ 50%]
+tests/test_budget.py::test_all_invalid_purchases_raises_error PASSED                                                                                     [ 75%]
+tests/test_budget.py::test_monthly_calculations_invariants PASSED                                                                                        [100%]
+
+====================================================================== 4 passed in 0.47s ======================================================================

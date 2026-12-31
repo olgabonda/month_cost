@@ -1,0 +1,34 @@
+Домашнє завдання 7, крок A: схема бази моєї програми
+=====================================================
+
+Програма (з домашнього 5 та 6): "My budget" Expenses
+Що зберігає база (1–2 речення): дані складаються з трьох таблиць:довідник цін, довідник категорій та витрати (покупки). Дані вигадані.
+
+Таблиця 1: TABLE categories____ 
+    item_name TEXT PRIMARY KEY,
+    category TEXT NOT NULL
+    ...
+
+Таблиця 2: TABLE "prices"___
+	"item_name"	TEXT,
+	"category"	TEXT,
+	"unit_price_uah"	REAL
+
+
+Таблиця 3: TABLE "purchases" __
+	"date"	TEXT,
+	"item_name"	TEXT,
+	"category"	TEXT,
+	"quantity"	REAL,
+	"unit"	TEXT
+
+
+Зв'язки:
+    таблиця1._prices_____ → таблиця2.categories   (один до багатьох: один category ____ має багато __item_name__)
+    таблиця1._prices_____ → таблиця2.purchases   (один до багатьох: один item_name ____ має багато __date__)
+
+Приклад (habits.db із заняття):
+    people(id, name, city)
+    habits(id, name, price_uah, category)
+    person_habits(person_id → people.id, habit_id → habits.id, times_per_week)
+    dreams(id, name, price_uah)
